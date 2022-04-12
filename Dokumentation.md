@@ -22,7 +22,7 @@ Tamara Volic | 05/04/22 - 14/04/22
 | ---------- | ----------- | ----------- | ---------- | ----------- | ----------- |
 | 1| 1| Verbindungen abfragen | Als Außendienst Mitarbeiter möchte ich die nächsten 4 Verbindungen zwischen Start- und Endstation angezeigt bekommen. | - Die nächsten 4 Verbindungen werden angezeigt <br> - Start- und Endstation können eingegeben werden |:thumbsdown:|
 | 2| 1| Station Suchen| Als Außendienst Mitarbeiter möchte ich eine Station suchen können.| - Der Stationsname kann eingegeben werden. <br> - Die Station wird angezeigt |:thumbsdown:|
-| 3| 1 | Abfahrtstafel | Als Außendienst Mitarbeiter möchte ich alle ausgehenden Abfahrten einer Station auf einer Abfahrtstafel anzeigen können. | - Die nächsten Verbindungen werden angezeigt <br> - Es wird in einer Tabellen Form ausgegeben (Bsp: BHF LU ) |:thumbsdown:|
+| 3| 1 | Abfahrtstafel | Als Außendienst Mitarbeiter möchte ich alle ausgehenden Abfahrten einer Station auf einer Abfahrtstafel anzeigen können. | - Die nächsten Verbindungen werden angezeigt <br> - Es wird in einer Tabellen Form ausgegeben (Bsp: BF LU) |:thumbsdown:|
 | 4| 2| Suchvorschläge | Als Außendienst Mitarbeiter möchte ich während dem eintippen Vorschläge bezüglich meiner Eingabe bekommen.|   |:thumbsdown:|
 | 5| 2| Zukünftige Verbindungen | Als Außendienst Mitarbeiter möchte ich bei Eingabe von Datum und Uhrzeit die Verbindungen angezeigt bekommen. |  |:thumbsdown:|
 | 6| 3| Station auf Karte | Als Außendienst Mitarbeiter möchte ich auf einer Karte sehen, wo sich die Station befindet. |  |:thumbsdown:|
