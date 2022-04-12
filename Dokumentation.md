@@ -34,3 +34,9 @@ In diesem Dokument findet man die verschiedenen User Stories und die passenden T
 | 9| 4| Ticket Kaufen | Eigene Idee.. |  |:thumbsdown:|
 
 Wenn Erfüllt: :thumbsup:
+
+## Testfälle
+
+## Testprotokoll
+
+## Fehler & Bugs
