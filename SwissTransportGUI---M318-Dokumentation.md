@@ -1,0 +1,34 @@
+Welcome to the SwissTransport ÜK project!
+
+# SwissTransport
+Tamara Volic | 05/04/22 - 14/04/22
+
+### Inhaltsverzeichnis
+
+## Einleitung
+### Zweck des Dokumentes
+
+## Fehler & Bugs
+
+## Mockups
+<img width="556" alt="image" src="https://user-images.githubusercontent.com/69680222/162215836-92872d92-c0a5-4533-8dfe-c3fb60454696.png">
+<img width="182" alt="image" src="https://user-images.githubusercontent.com/69680222/162215961-85ec7e05-9acc-4a55-bb77-4ac10f036e85.png">
+
+## Ablaufdiagramm Station Suchen
+![image](https://user-images.githubusercontent.com/69680222/162909817-25a042fa-31f9-4f4b-b353-f53b83b22650.png)
+
+## User Stories
+| ID | Priorität | Titel |Beschrieb | Abnahmekriterien | Erfüllt |
+| ---------- | ----------- | ----------- | ---------- | ----------- | ----------- |
+| 1| 1| Verbindungen abfragen | Als Außendienst Mitarbeiter möchte ich die nächsten 4 Verbindungen zwischen Start- und Endstation angezeigt bekommen. | - First item |:thumbsdown:|
+| 2| 1| Station Suchen| Als Außendienst Mitarbeiter möchte ich eine Station suchen können.|  |:thumbsdown:|
+| 3| 1 | Abfahrtstafel | Als Außendienst Mitarbeiter möchte ich alle ausgehenden Abfahrten einer Station auf einer Abfahrtstafel anzeigen können. |  |:thumbsdown:|
+| 4| 2| Suchvorschläge | Als Außendienst Mitarbeiter möchte ich während dem eintippen Vorschläge bezüglich meiner Eingabe bekommen.|   |:thumbsdown:|
+| 5| 2| Zukünftige Verbindungen | Als Außendienst Mitarbeiter möchte ich bei Eingabe von Datum und Uhrzeit die Verbindungen angezeigt bekommen. |  |:thumbsdown:|
+| 6| 3| Station auf Karte | Als Außendienst Mitarbeiter möchte ich auf einer Karte sehen, wo sich die Station befindet. |  |:thumbsdown:|
+| 7| 3| Station in der Nähe | Als Außendienst Mitarbeiter möchte ich auf einer Karte Stationen in meiner Nähe sehen. |  |:thumbsdown:|
+| 8| 3| Verbindung Teilen | Als Außendienst Mitarbeiter möchte ich eine Verbindung per Mail teilen können.|  |:thumbsdown:|
+| 9| 4| Titel | Eigene Idee.. |  |:thumbsdown:|
+
+Wenn Erfüllt: :thumbsup:
+### Status
