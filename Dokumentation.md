@@ -28,6 +28,6 @@ Tamara Volic | 05/04/22 - 14/04/22
 | 6| 3| Station auf Karte | Als Außendienst Mitarbeiter möchte ich auf einer Karte sehen, wo sich die Station befindet. |  |:thumbsdown:|
 | 7| 3| Station in der Nähe | Als Außendienst Mitarbeiter möchte ich auf einer Karte Stationen in meiner Nähe sehen. |  |:thumbsdown:|
 | 8| 3| Verbindung Teilen | Als Außendienst Mitarbeiter möchte ich eine Verbindung per Mail teilen können.|  |:thumbsdown:|
-| 9| 4| Titel | Eigene Idee.. |  |:thumbsdown:|
+| 9| 4| Ticket Kaufen | Eigene Idee.. |  |:thumbsdown:|
 
 Wenn Erfüllt: :thumbsup:
