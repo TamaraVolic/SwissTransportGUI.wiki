@@ -36,6 +36,8 @@ In diesem Dokument findet man die verschiedenen User Stories und die passenden T
 
 Wenn Erfüllt: :thumbsup:
 
+Man kann alles mit den Tabs und pfeilen verfolgen
+
 ## Testfälle
 
 ## Testprotokoll
