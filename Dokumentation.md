@@ -1,4 +1,4 @@
-Welcome to the SwissTransport ÜK project!
+Willkommen zum SwissTransport ÜK Projekt!
 
 # SwissTransport
 Tamara Volic | 05/04/22 - 14/04/22
@@ -31,11 +31,3 @@ Tamara Volic | 05/04/22 - 14/04/22
 | 9| 4| Titel | Eigene Idee.. |  |:thumbsdown:|
 
 Wenn Erfüllt: :thumbsup:
-### Status
-
-
-
-
-
-
-
