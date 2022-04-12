@@ -20,7 +20,7 @@ Tamara Volic | 05/04/22 - 14/04/22
 ## User Stories
 | ID | Priorität | Titel |Beschrieb | Abnahmekriterien | Erfüllt |
 | ---------- | ----------- | ----------- | ---------- | ----------- | ----------- |
-| 1| 1| Verbindungen abfragen | Als Außendienst Mitarbeiter möchte ich die nächsten 4 Verbindungen zwischen Start- und Endstation angezeigt bekommen. | - Die nächsten 4 Verbindungen werden angezeigt - Start- und Endstation können eingegeben werden |:thumbsdown:|
+| 1| 1| Verbindungen abfragen | Als Außendienst Mitarbeiter möchte ich die nächsten 4 Verbindungen zwischen Start- und Endstation angezeigt bekommen. | - Die nächsten 4 Verbindungen werden angezeigt <br> - Start- und Endstation können eingegeben werden |:thumbsdown:|
 | 2| 1| Station Suchen| Als Außendienst Mitarbeiter möchte ich eine Station suchen können.|  |:thumbsdown:|
 | 3| 1 | Abfahrtstafel | Als Außendienst Mitarbeiter möchte ich alle ausgehenden Abfahrten einer Station auf einer Abfahrtstafel anzeigen können. |  |:thumbsdown:|
 | 4| 2| Suchvorschläge | Als Außendienst Mitarbeiter möchte ich während dem eintippen Vorschläge bezüglich meiner Eingabe bekommen.|   |:thumbsdown:|
