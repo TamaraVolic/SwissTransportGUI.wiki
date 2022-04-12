@@ -6,9 +6,12 @@ Tamara Volic | 05/04/22 - 14/04/22
 ### Inhaltsverzeichnis
 
 ## Einleitung
-### Zweck des Dokumentes
+Dokumentation der Applikation SwissTransportGUI für das ÜK Modul-318.
+Beim SwissTransport handelt es sich um das Anzeigen verschiedener ÖV-Verbindungen, Karten und auch die Möglichkeit Verbindugen via E-Mail zu teilen.
 
-## Fehler & Bugs
+### Zweck des Dokumentes
+Der Zweck des Dokumentes ist es das man sehen kann welche Verschiedenen Schritte es hat so ein Projekt zu programmieren.
+In diesem Dokument findet man die verschiedenen User Stories und die passenden Tests.
 
 ## Mockups
 <img width="556" alt="image" src="https://user-images.githubusercontent.com/69680222/162215836-92872d92-c0a5-4533-8dfe-c3fb60454696.png">
