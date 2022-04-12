@@ -29,7 +29,7 @@ In diesem Dokument findet man die verschiedenen User Stories und die passenden T
 | 4| 2| Suchvorschläge | Als Außendienst Mitarbeiter möchte ich während dem eintippen Vorschläge bezüglich meiner Eingabe bekommen.| - Bei jedem Buchstaben wird ein Vorschlag angezeigt <br> - Vorschläge werden unter dem Benutzen Textfeld angezeigt |:thumbsdown:|
 | 5| 2| Zukünftige Verbindungen | Als Außendienst Mitarbeiter möchte ich bei Eingabe von Datum und Uhrzeit die Verbindungen angezeigt bekommen. | - Ich kann das Datum eingeben <br> - Ich kann die Uhrzeit eingeben <br> - Zukünftige Verbindungen werden angezeigt |:thumbsdown:|
 | 6| 3| Station auf Karte | Als Außendienst Mitarbeiter möchte ich auf einer Karte sehen, wo sich die Station befindet. | - Die Karte wird angezeigt |:thumbsdown:|
-| 7| 3| Station in der Nähe | Als Außendienst Mitarbeiter möchte ich auf einer Karte Stationen in meiner Nähe sehen. | Die Stationen in der Nähe werden angezeigt |:thumbsdown:|
+| 7| 3| Station in der Nähe | Als Außendienst Mitarbeiter möchte ich auf einer Karte Stationen in meiner Nähe sehen. | - Die Stationen in der Nähe werden angezeigt |:thumbsdown:|
 | 8| 3| Verbindung Teilen | Als Außendienst Mitarbeiter möchte ich eine Verbindung per Mail teilen können.| - Es wird eine Mail gesendet  |:thumbsdown:|
 | 9| 4| Ticket Kaufen | Eigene Idee.. |  |:thumbsdown:|
 
