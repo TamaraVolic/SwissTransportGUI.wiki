@@ -40,6 +40,14 @@ Man kann alles mit den Tabs und Pfeilen verfolgen
 
 ## Testfälle
 
+| Schritt | Aktion | Erwartetes Resultat | Erfüllt | Abweichendes Resultat |
+| ----------- | ----------- | ----------- | ----------- | ----------- |
+| 1| Title | Title | Title | Title |
+| 2| Title | Title | Title | Title |
+| 3| Title | Title | Title | Title |
+| 4| Title | Title | Title | Title |
+| 5| Title | Title | Title | Title |
+
 ## Testprotokoll
 
 ## Fehler & Bugs
