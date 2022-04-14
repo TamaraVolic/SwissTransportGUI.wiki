@@ -31,7 +31,7 @@ In diesem Dokument findet man die verschiedenen User Stories und die passenden T
 | 5| 2| Zukünftige Verbindungen | Als Außendienst Mitarbeiter möchte ich bei Eingabe von Datum und Uhrzeit die Verbindungen angezeigt bekommen. | - Ich kann das Datum eingeben <br> - Ich kann die Uhrzeit eingeben <br> - Zukünftige Verbindungen werden angezeigt |:wavy_dash: |
 | 6| 3| Station auf Karte | Als Außendienst Mitarbeiter möchte ich auf einer Karte sehen, wo sich die Station befindet. | - Die Karte wird angezeigt |:wavy_dash:|
 | 7| 3| Station in der Nähe | Als Außendienst Mitarbeiter möchte ich auf einer Karte Stationen in meiner Nähe sehen. | - Die Stationen in der Nähe werden angezeigt |:x:|
-| 8| 3| Verbindung Teilen | Als Außendienst Mitarbeiter möchte ich eine Verbindung per Mail teilen können.| - Es wird eine Mail gesendet  |:wavy_dash: |
+| 8| 3| Verbindung Teilen | Als Außendienst Mitarbeiter möchte ich eine Verbindung per Mail teilen können.| - Es wird eine Mail gesendet  |:x: |
 | 9| 4| Verbindungen wechseln | Als Aussendienst Mitarbeiter möchte ich das Start- und Endziel wechseln können. | - Start- und Endziel werden gewächselt |✅|
 
 Wenn Erfüllt: ✅
