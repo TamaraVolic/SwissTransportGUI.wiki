@@ -79,40 +79,40 @@ Anforderung: Programm gestartet
 
 ## Testprotokoll
 ### Tester:
-Name Vorname, Datum
+Volic Tamara, 14.04.2022
 
 **Abfahrtstafel anzeigen**
 
 Anforderungen: Programm gestartet
 | Schritt | Aktion | Erwartetes Resultat | Erfüllt | Abweichendes Resultat |
 | ----------- | ----------- | ----------- | ----------- | ----------- |
-| 1| Timetable wird angeklickt  | - Auf dem Bildschirm wird der "Timetable" Tab angezeigt |  | |
-| 2| Stationsname "Luzern" wird eingegeben und Search gedrückt. | Es werden alle Abfahren von Luzern aus angezeigt |  |  |
+| 1| Timetable wird angeklickt  | - Auf dem Bildschirm wird der "Timetable" Tab angezeigt | :white_check_mark:  | |
+| 2| Stationsname "Luzern" wird eingegeben und Search gedrückt. | Es werden alle Abfahren von Luzern aus angezeigt | :white_check_mark:  |  |
 
 **Verbindung suchen**
 
 Anforderungen: Programm gestartet
 | Schritt | Aktion | Erwartetes Resultat | Erfüllt | Abweichendes Resultat |
 | ----------- | ----------- | ----------- | ----------- | ----------- |
-| 1| Connections wird angeklickt | - Auf dem Bildschirm wird der "Connections" Tab angezeigt |  |  |
-| 2| In der "From" ComboBox wird "Zug" eingegeben und in der "To" ComboBox wird "Stans" eigegeben und auf Search gedrückt| - Liste der Verbindungen von Zug auf Stans werden angezeigt | | |
-| 3| In der "Form" ComboBox wird Luzern eigegeben und in der "To" ComboBox wird nichts eigegeben und auf Search gedrückt| - Es kommt eine Fehlermeldung das man die Felder vervollständigen sollte.| | |
+| 1| Connections wird angeklickt | - Auf dem Bildschirm wird der "Connections" Tab angezeigt | :white_check_mark: |  |
+| 2| In der "From" ComboBox wird "Zug" eingegeben und in der "To" ComboBox wird "Stans" eigegeben und auf Search gedrückt| - Liste der Verbindungen von Zug auf Stans werden angezeigt |:white_check_mark: | |
+| 3| In der "Form" ComboBox wird Luzern eigegeben und in der "To" ComboBox wird nichts eigegeben und auf Search gedrückt| - Es kommt eine Fehlermeldung das man die Felder vervollständigen sollte.| :white_check_mark: | |
 
 **Station Nearby Map**
 
 Anforderungen: Programm gestartet
 | Schritt | Aktion | Erwartetes Resultat | Erfüllt | Abweichendes Resultat |
 | ----------- | ----------- | ----------- | ----------- | ----------- |
-| 1| Stations Nearby Map wird angeklickt| - Auf dem Bildschirm wird der "Stations Nearby Map" angezeigt | | |
-| 2| Man drückt ohne Text auf den Search Button| - Die Weltkarte wird angezeigt | | |
+| 1| Stations Nearby Map wird angeklickt| - Auf dem Bildschirm wird der "Stations Nearby Map" angezeigt | :white_check_mark: | |
+| 2| Man drückt ohne Text auf den Search Button| - Die Weltkarte wird angezeigt | :white_check_mark: | |
 
 **Search Station**
 
 Anforderung: Programm gestartet
 | Schritt | Aktion | Erwartetes Resultat | Erfüllt | Abweichendes Resultat |
 | ----------- | ----------- | ----------- | ----------- | ----------- |
-| 1| Search Station wird angeklickt| - Auf dem Bildschirm wird der "Search Station" angezeigt | |  |
-| 2| Es wir im TextFeld "Lausanne" eingegeben und Search gedrückt | - Es werden alle Station in Lausanne angezeigt |  |  |
+| 1| Search Station wird angeklickt| - Auf dem Bildschirm wird der "Search Station" angezeigt | :white_check_mark: |  |
+| 2| Es wir im TextFeld "Lausanne" eingegeben und Search gedrückt | - Es werden alle Station in Lausanne angezeigt | :white_check_mark: |  |
 ## Fehler & Bugs
 ### Fehler
 **MSB3884** <br>
