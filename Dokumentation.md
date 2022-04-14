@@ -33,9 +33,9 @@ User Stories sind die Wünsche des Benutzers und was diese Wünsche erfüllen.
 | 3| 1 | Abfahrtstafel | Als Außendienstmitarbeiter möchte ich alle ausgehenden Abfahrten einer Station auf einer Abfahrtstafel anzeigen können. | - Die nächsten Verbindungen werden angezeigt <br> - Es wird in einer Tabellenform ausgegeben |✅|
 | 4| 2| Suchvorschläge | Als Außendienstmitarbeiter möchte ich während dem eintippen Vorschläge bezüglich meiner Eingabe bekommen.| - Bei jedem Buchstaben wird ein Vorschlag angezeigt <br> - Vorschläge werden unter dem Benutzen Textfeld angezeigt |:x:|
 | 5| 2| Zukünftige Verbindungen | Als Außendienstmitarbeiter möchte ich bei Eingabe von Datum und Uhrzeit die Verbindungen angezeigt bekommen. | - Ich kann das Datum eingeben <br> - Ich kann die Uhrzeit eingeben <br> - Zukünftige Verbindungen werden angezeigt |:wavy_dash: |
-| 6| 3| Station auf Karte | Als Außendienstmitarbeiter möchte ich auf einer Karte sehen, wo sich die Station befindet. | - Die Karte wird angezeigt |:wavy_dash:|
+| 6| 3| Station auf Karte | Als Außendienstmitarbeiter möchte ich auf einer Karte sehen, wo sich die Station befindet. | - Die Karte wird angezeigt |:x: Konnte nicht richtig erfüllt werden, jedoch hat es einen Link auf den Button welches zu Google Maps führt.|
 | 7| 3| Station in der Nähe | Als Außendienstmitarbeiter möchte ich auf einer Karte Stationen in meiner Nähe sehen. | - Die Stationen in der Nähe werden angezeigt |:x:|
-| 8| 3| Verbindung Teilen | Als Außendienstmitarbeiter möchte ich eine Verbindung per Mail teilen können.| - Es wird eine Mail gesendet  |:x: |
+| 8| 3| Verbindung Teilen | Als Außendienstmitarbeiter möchte ich eine Verbindung per Mail teilen können.| - Es wird eine Mail gesendet  | :x: Konnte nicht richtig erfüllt werden, jedoch hat es einen Link auf den Button welches zu GMX führt. |
 | 9| 4| Verbindungen wechseln | Als Außendienstmitarbeiter möchte ich das Start- und Endziel wechseln können. | - Start- und Endziel werden gewechselt |✅|
 
 Wenn erfüllt: ✅ <br>
