@@ -3,8 +3,6 @@ Willkommen zum SwissTransport ÜK Projekt!
 # SwissTransport
 Tamara Volic | 05/04/22 - 14/04/22
 
-### Inhaltsverzeichnis
-
 ## Einleitung
 Dokumentation der Applikation SwissTransportGUI für das ÜK Modul-318.
 Beim SwissTransport handelt es sich um das Anzeigen verschiedener ÖV-Verbindungen, Karten und auch die Möglichkeit Verbindugen via E-Mail zu teilen.
