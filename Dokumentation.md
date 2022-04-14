@@ -24,17 +24,17 @@ In diesem Dokument findet man die verschiedenen User Stories und die passenden T
 ## User Stories
 | ID | Priorität | Titel |Beschrieb | Abnahmekriterien | Erfüllt |
 | ---------- | ----------- | ----------- | ---------- | ----------- | ----------- |
-| 1| 1| Verbindungen abfragen | Als Außendienst Mitarbeiter möchte ich die nächsten 4 Verbindungen zwischen Start- und Endstation angezeigt bekommen. | - Die nächsten 4 Verbindungen werden angezeigt <br> - Start- und Endstation können eingegeben werden |:thumbsup:|
-| 2| 1| Station Suchen| Als Außendienst Mitarbeiter möchte ich eine Station suchen können.| - Der Stationsname kann eingegeben werden. <br> - Die Station wird angezeigt |:thumbsup:|
-| 3| 1 | Abfahrtstafel | Als Außendienst Mitarbeiter möchte ich alle ausgehenden Abfahrten einer Station auf einer Abfahrtstafel anzeigen können. | - Die nächsten Verbindungen werden angezeigt <br> - Es wird in einer Tabellen Form ausgegeben |:thumbsup:|
+| 1| 1| Verbindungen abfragen | Als Außendienst Mitarbeiter möchte ich die nächsten 4 Verbindungen zwischen Start- und Endstation angezeigt bekommen. | - Die nächsten 4 Verbindungen werden angezeigt <br> - Start- und Endstation können eingegeben werden |✅|
+| 2| 1| Station Suchen| Als Außendienst Mitarbeiter möchte ich eine Station suchen können.| - Der Stationsname kann eingegeben werden. <br> - Die Station wird angezeigt |✅|
+| 3| 1 | Abfahrtstafel | Als Außendienst Mitarbeiter möchte ich alle ausgehenden Abfahrten einer Station auf einer Abfahrtstafel anzeigen können. | - Die nächsten Verbindungen werden angezeigt <br> - Es wird in einer Tabellen Form ausgegeben |✅|
 | 4| 2| Suchvorschläge | Als Außendienst Mitarbeiter möchte ich während dem eintippen Vorschläge bezüglich meiner Eingabe bekommen.| - Bei jedem Buchstaben wird ein Vorschlag angezeigt <br> - Vorschläge werden unter dem Benutzen Textfeld angezeigt |:thumbsdown:|
 | 5| 2| Zukünftige Verbindungen | Als Außendienst Mitarbeiter möchte ich bei Eingabe von Datum und Uhrzeit die Verbindungen angezeigt bekommen. | - Ich kann das Datum eingeben <br> - Ich kann die Uhrzeit eingeben <br> - Zukünftige Verbindungen werden angezeigt |:thumbsdown:|
 | 6| 3| Station auf Karte | Als Außendienst Mitarbeiter möchte ich auf einer Karte sehen, wo sich die Station befindet. | - Die Karte wird angezeigt |:thumbsdown:|
 | 7| 3| Station in der Nähe | Als Außendienst Mitarbeiter möchte ich auf einer Karte Stationen in meiner Nähe sehen. | - Die Stationen in der Nähe werden angezeigt |:thumbsdown:|
 | 8| 3| Verbindung Teilen | Als Außendienst Mitarbeiter möchte ich eine Verbindung per Mail teilen können.| - Es wird eine Mail gesendet  |:thumbsdown:|
-| 9| 4| Verbindungen wechseln | Als Aussendienst Mitarbeiter möchte ich das Start- und Endziel wechseln können. | - Start- und Endziel werden gewächselt |:thumbsup:|
+| 9| 4| Verbindungen wechseln | Als Aussendienst Mitarbeiter möchte ich das Start- und Endziel wechseln können. | - Start- und Endziel werden gewächselt |✅|
 
-Wenn Erfüllt: :thumbsup:
+Wenn Erfüllt: ✅
 Wenn nicht Erfüllt :thumbdown:
 
 Man kann alles mit den Tabs und Pfeilen verfolgen
@@ -75,8 +75,6 @@ Anforderung: Programm gestartet
 | 1| Search Nearby Station wird angeklickt| - Auf dem Bildschirm wird der "Search Station" angezeigt | |  |
 | 2| Es wir im TextFeld "Lausanne" eingegeben und Search gedrückt | - Es werden alle Station in Lausanne angezeigt |  |  |
 
-
-
 ## Testprotokoll
 ### Tester:
 Volic Tamara, 14.04.2022
@@ -86,43 +84,44 @@ Volic Tamara, 14.04.2022
 Anforderungen: Programm gestartet
 | Schritt | Aktion | Erwartetes Resultat | Erfüllt | Abweichendes Resultat |
 | ----------- | ----------- | ----------- | ----------- | ----------- |
-| 1| Timetable wird angeklickt  | - Auf dem Bildschirm wird der "Timetable" Tab angezeigt | :white_check_mark:  | |
-| 2| Stationsname "Luzern" wird eingegeben und Search gedrückt. | Es werden alle Abfahren von Luzern aus angezeigt | :white_check_mark:  |  |
+| 1| Timetable wird angeklickt  | - Auf dem Bildschirm wird der "Timetable" Tab angezeigt | ✅  | |
+| 2| Stationsname "Luzern" wird eingegeben und Search gedrückt. | Es werden alle Abfahren von Luzern aus angezeigt | ✅  |  |
 
 **Verbindung suchen**
 
 Anforderungen: Programm gestartet
 | Schritt | Aktion | Erwartetes Resultat | Erfüllt | Abweichendes Resultat |
 | ----------- | ----------- | ----------- | ----------- | ----------- |
-| 1| Connections wird angeklickt | - Auf dem Bildschirm wird der "Connections" Tab angezeigt | :white_check_mark: |  |
-| 2| In der "From" ComboBox wird "Zug" eingegeben und in der "To" ComboBox wird "Stans" eigegeben und auf Search gedrückt| - Liste der Verbindungen von Zug auf Stans werden angezeigt |:white_check_mark: | |
-| 3| In der "Form" ComboBox wird Luzern eigegeben und in der "To" ComboBox wird nichts eigegeben und auf Search gedrückt| - Es kommt eine Fehlermeldung das man die Felder vervollständigen sollte.| :white_check_mark: | |
+| 1| Connections wird angeklickt | - Auf dem Bildschirm wird der "Connections" Tab angezeigt | ✅ |  |
+| 2| In der "From" ComboBox wird "Zug" eingegeben und in der "To" ComboBox wird "Stans" eigegeben und auf Search gedrückt| - Liste der Verbindungen von Zug auf Stans werden angezeigt | ✅ | |
+| 3| In der "Form" ComboBox wird Luzern eigegeben und in der "To" ComboBox wird nichts eigegeben und auf Search gedrückt| - Es kommt eine Fehlermeldung das man die Felder vervollständigen sollte.| ✅ | |
 
 **Station Nearby Map**
 
 Anforderungen: Programm gestartet
 | Schritt | Aktion | Erwartetes Resultat | Erfüllt | Abweichendes Resultat |
 | ----------- | ----------- | ----------- | ----------- | ----------- |
-| 1| Stations Nearby Map wird angeklickt| - Auf dem Bildschirm wird der "Stations Nearby Map" angezeigt | :white_check_mark: | |
-| 2| Man drückt ohne Text auf den Search Button| - Die Weltkarte wird angezeigt | :white_check_mark: | |
+| 1| Stations Nearby Map wird angeklickt| - Auf dem Bildschirm wird der "Stations Nearby Map" angezeigt | ✅ | |
+| 2| Man drückt ohne Text auf den Search Button| - Die Weltkarte wird angezeigt | ✅ | |
 
 **Search Station**
 
 Anforderung: Programm gestartet
 | Schritt | Aktion | Erwartetes Resultat | Erfüllt | Abweichendes Resultat |
 | ----------- | ----------- | ----------- | ----------- | ----------- |
-| 1| Search Station wird angeklickt| - Auf dem Bildschirm wird der "Search Station" angezeigt | :white_check_mark: |  |
-| 2| Es wir im TextFeld "Lausanne" eingegeben und Search gedrückt | - Es werden alle Station in Lausanne angezeigt | :white_check_mark: |  |
+| 1| Search Station wird angeklickt| - Auf dem Bildschirm wird der "Search Station" angezeigt | ✅ |  |
+| 2| Es wir im TextFeld "Lausanne" eingegeben und Search gedrückt | - Es werden alle Station in Lausanne angezeigt | ✅ |  |
 ## Fehler & Bugs
 ### Fehler
 **MSB3884** <br>
 ![image](https://user-images.githubusercontent.com/69680222/163334331-c057d27a-f695-40dd-8877-df69f4fb0290.png) <br>
 Dieser Fehler wird nach Urs Nussbaumer nicht Bewertet.
 
-| Schritt | Aktion | Erwartetes Resultat | Erfüllt | Abweichendes Resultat |
-| ----------- | ----------- | ----------- | ----------- | ----------- |
-| 1| Title | Title | Title | Title |
-| 2| Title | Title | Title | Title |
-| 3| Title | Title | Title | Title |
-| 4| Title | Title | Title | Title |
-| 5| Title | Title | Title | Title |
+## Fazit
+In dieser ÜK Zeit habe ich bemerkt das es nicht immer schnell arbeiten muss, wenn es Funktioniert.
+Ich habe mich sehr gestresst was dann zu Fehlern führte und habe dann versucht genauer zu arbeiten.
+Dank Urs konnte ich Fragen klären und er hat mir auch verschiedene Tipps gegeben.
+Im großen und ganzen bin ich "Okay zufrieden" mit meinem Projekt da ich das Projekt schon gerne Fertig geschafft hätte.
+Für diesen Schritt werde ich vielleicht noch eine weile zuhause daran arbeiten.
+
+Ich fand diesen ÜK am interessantesten da wir alle das gleiche Projekte hatten, man sah auch wie verschieden man das Design machen kann oder auch den Code, verbessern und erleichtern kann.
