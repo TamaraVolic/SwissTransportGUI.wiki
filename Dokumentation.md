@@ -114,7 +114,10 @@ Anforderung: Programm gestartet
 | 1| Search Station wird angeklickt| - Auf dem Bildschirm wird der "Search Station" angezeigt | |  |
 | 2| Es wir im TextFeld "Lausanne" eingegeben und Search gedrückt | - Es werden alle Station in Lausanne angezeigt |  |  |
 ## Fehler & Bugs
-
+###Fehler
+**MSB3884**
+![image](https://user-images.githubusercontent.com/69680222/163334331-c057d27a-f695-40dd-8877-df69f4fb0290.png)
+Dieser Fehler wird nach Urs Nussbaumer nicht Bewertet.
 
 | Schritt | Aktion | Erwartetes Resultat | Erfüllt | Abweichendes Resultat |
 | ----------- | ----------- | ----------- | ----------- | ----------- |
