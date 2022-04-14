@@ -17,8 +17,11 @@ In diesem Dokument findet man die verschiedenen User Stories und die passenden T
 <img width="556" alt="image" src="https://user-images.githubusercontent.com/69680222/162215836-92872d92-c0a5-4533-8dfe-c3fb60454696.png">
 <img width="182" alt="image" src="https://user-images.githubusercontent.com/69680222/162215961-85ec7e05-9acc-4a55-bb77-4ac10f036e85.png">
 
-## Ablaufdiagramm Station Suchen
+## Ablaufdiagramm Verbindung suchen
 ![image](https://user-images.githubusercontent.com/69680222/163379888-aa088a78-867b-45cd-97c7-77bd5ebc37a2.png)
+
+Die Idee um die Verbindung zu suchen ist diese:
+Man Startet das Programm und füllt die beiden ComboBoxes From und To ein. Wenn ein Wert fehlt oder keine Werte in der ComboBox eingeschrieben worden ist, gibt es eine Fehlermeldung aus: "Bitte füllen Sie das erwünschte Start- und Endziel ein", wenn es jedoch befüllt worden ist fragt man ob die Zeit auch schon eingefügt worden ist. Wenn das auch der Fall ist sollte man den Search Button bedienen und es dann im Grid Ausgeben.
 
 
 ## User Stories
