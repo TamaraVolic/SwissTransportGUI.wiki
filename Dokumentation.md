@@ -26,6 +26,8 @@ Man Startet das Programm und füllt die beiden ComboBoxes From und To ein. Wenn 
 
 
 ## User Stories
+User Stories sind die Wünsche des Benutzers und was diese Wünsche erfüllen.
+
 | ID | Priorität | Titel |Beschrieb | Abnahmekriterien | Erfüllt |
 | ---------- | ----------- | ----------- | ---------- | ----------- | ----------- |
 | 1| 1| Verbindungen abfragen | Als Außendienst Mitarbeiter möchte ich die nächsten 4 Verbindungen zwischen Start- und Endstation angezeigt bekommen. | - Die nächsten 4 Verbindungen werden angezeigt <br> - Start- und Endstation können eingegeben werden |✅|
