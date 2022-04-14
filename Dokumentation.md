@@ -60,20 +60,20 @@ Anforderungen: Programm gestartet
 | 2| In der "From" ComboBox wird "Zug" eingegeben und in der "To" ComboBox wird "Stans" eigegeben und auf Search gedrückt| - Liste der Verbindungen von Zug auf Stans werden angezeigt | | |
 | 3| In der "Form" ComboBox wird Luzern eigegeben und in der "To" ComboBox wird nichts eigegeben und auf Search gedrückt| - Es kommt eine Fehlermeldung das man die Felder vervollständigen sollte.| | |
 
-**Station Nearby Map**
+**Map**
 
 Anforderungen: Programm gestartet
 | Schritt | Aktion | Erwartetes Resultat | Erfüllt | Abweichendes Resultat |
 | ----------- | ----------- | ----------- | ----------- | ----------- |
-| 1| Stations Nearby Map wird angeklickt| - Auf dem Bildschirm wird der "Stations Nearby Map" angezeigt | | |
+| 1| Map wird angeklickt| - Auf dem Bildschirm wird die " Map" angezeigt | | |
 | 2| Man drückt ohne Text auf den Search Button| - Die Weltkarte wird angezeigt | | |
 
-**Search Nearby Station**
+**Search Station**
 
 Anforderung: Programm gestartet
 | Schritt | Aktion | Erwartetes Resultat | Erfüllt | Abweichendes Resultat |
 | ----------- | ----------- | ----------- | ----------- | ----------- |
-| 1| Search Nearby Station wird angeklickt| - Auf dem Bildschirm wird der "Search Station" angezeigt | |  |
+| 1| Search Station wird angeklickt| - Auf dem Bildschirm wird der "Search Station" angezeigt | |  |
 | 2| Es wir im TextFeld "Lausanne" eingegeben und Search gedrückt | - Es werden alle Station in Lausanne angezeigt |  |  |
 
 ## Testprotokoll
@@ -97,12 +97,12 @@ Anforderungen: Programm gestartet
 | 2| In der "From" ComboBox wird "Zug" eingegeben und in der "To" ComboBox wird "Stans" eigegeben und auf Search gedrückt| - Liste der Verbindungen von Zug auf Stans werden angezeigt | ✅ | |
 | 3| In der "Form" ComboBox wird Luzern eigegeben und in der "To" ComboBox wird nichts eigegeben und auf Search gedrückt| - Es kommt eine Fehlermeldung das man die Felder vervollständigen sollte.| ✅ | |
 
-**Station Nearby Map**
+**Map**
 
 Anforderungen: Programm gestartet
 | Schritt | Aktion | Erwartetes Resultat | Erfüllt | Abweichendes Resultat |
 | ----------- | ----------- | ----------- | ----------- | ----------- |
-| 1| Stations Nearby Map wird angeklickt| - Auf dem Bildschirm wird der "Stations Nearby Map" angezeigt | ✅ | |
+| 1| Map wird angeklickt| - Auf dem Bildschirm wird die "Map" angezeigt | ✅ | |
 | 2| Man drückt ohne Text auf den Search Button| - Die Weltkarte wird angezeigt | ✅ | |
 
 **Search Station**
