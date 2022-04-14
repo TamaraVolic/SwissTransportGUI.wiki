@@ -34,8 +34,8 @@ In diesem Dokument findet man die verschiedenen User Stories und die passenden T
 | 8| 3| Verbindung Teilen | Als Außendienst Mitarbeiter möchte ich eine Verbindung per Mail teilen können.| - Es wird eine Mail gesendet  |:x: |
 | 9| 4| Verbindungen wechseln | Als Aussendienst Mitarbeiter möchte ich das Start- und Endziel wechseln können. | - Start- und Endziel werden gewächselt |✅|
 
-Wenn Erfüllt: ✅
-Wenn halbwegs Erfüllt: :wavy_dash:
+Wenn Erfüllt: ✅ <br>
+Wenn halbwegs Erfüllt: :wavy_dash: <br>
 Wenn nicht Erfüllt: :x:
 
 Man kann alles mit den Tabs und Pfeilen verfolgen
