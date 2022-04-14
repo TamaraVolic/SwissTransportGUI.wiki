@@ -123,7 +123,7 @@ Anforderung: Programm gestartet
 ![image](https://user-images.githubusercontent.com/69680222/163334331-c057d27a-f695-40dd-8877-df69f4fb0290.png) <br>
 Dieser Fehler wird nach Urs Nussbaumer nicht Bewertet.
 
-##Schlussdesign
+## Schlussdesign
 Das Design wurde sehr ähnlich zu meinem Mockup und wollte es hier nochmals Teilen:
 <img width="429" alt="1" src="https://user-images.githubusercontent.com/69680222/163382895-ece507c4-b507-4e95-a1ca-59d686fdb630.PNG">
 <img width="434" alt="2" src="https://user-images.githubusercontent.com/69680222/163382897-9b35c81a-5544-4419-9784-9aa05cbc9ff6.PNG">
