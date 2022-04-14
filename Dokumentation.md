@@ -42,7 +42,7 @@ Man kann alles mit den Tabs und Pfeilen verfolgen
 ## Testen
 ### Testplan
 
-*Abfahrtstafel anzeigen*
+**Abfahrtstafel anzeigen**
 
 Anforderungen: Programm gestartet
 | Schritt | Aktion | Erwartetes Resultat | Erfüllt | Abweichendes Resultat |
@@ -50,10 +50,13 @@ Anforderungen: Programm gestartet
 | 1| Timetable wird angeklickt  | - Auf dem Bildschirm wird der "Timetable" Tab angezeigt |  | |
 | 2| Stationsname "Luzern" wird eingegeben und Suchen gedrückt. | Es werden alle Abfahren von Luzern aus angezeigt |  |  |
 
+**Verbindung suchen**
+
+Anforderungen: Programm gestartet
 | Schritt | Aktion | Erwartetes Resultat | Erfüllt | Abweichendes Resultat |
 | ----------- | ----------- | ----------- | ----------- | ----------- |
-| 1| Title | Title | Title | Title |
-| 2| Title | Title | Title | Title |
+| 1| Connections wird angeklickt | - Auf dem Bildschirm wird der "Connections" Tab angezeigt |  |  |
+| 2| In der "From" ComboBox wird "Zug" eingegeben und in der "To" ComboBox wird "Stans" eigegeben| - Liste der Verbindungen von Zug auf Stans werden angezeigt | | |
 | 3| Title | Title | Title | Title |
 | 4| Title | Title | Title | Title |
 | 5| Title | Title | Title | Title |
