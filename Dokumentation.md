@@ -96,6 +96,7 @@ Anforderungen: Programm gestartet
 | 1| Connections wird angeklickt | - Auf dem Bildschirm wird der "Connections" Tab angezeigt | ✅ |  |
 | 2| In der "From" ComboBox wird "Zug" eingegeben und in der "To" ComboBox wird "Stans" eigegeben und auf Search gedrückt| - Liste der Verbindungen von Zug auf Stans werden angezeigt | ✅ | |
 | 3| In der "Form" ComboBox wird Luzern eigegeben und in der "To" ComboBox wird nichts eigegeben und auf Search gedrückt| - Es kommt eine Fehlermeldung das man die Felder vervollständigen sollte.| ✅ | |
+| 1| Zeit mit dem Suchen eingeben | - Die Tabelle sollte mit der Zeit überstimmen | 〰️ : | - Die Zeit kommt von einer MessageBox hoch, jedoch wird es nicht mit den Zeiter übereinstimmen |
 
 **Map**
 
