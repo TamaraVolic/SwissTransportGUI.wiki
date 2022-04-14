@@ -48,7 +48,7 @@ Anforderungen: Programm gestartet
 | Schritt | Aktion | Erwartetes Resultat | Erfüllt | Abweichendes Resultat |
 | ----------- | ----------- | ----------- | ----------- | ----------- |
 | 1| Timetable wird angeklickt  | - Auf dem Bildschirm wird der "Timetable" Tab angezeigt |  | |
-| 2| Stationsname "Luzern" wird eingegeben und Suchen gedrückt. | Es werden alle Abfahren von Luzern aus angezeigt |  |  |
+| 2| Stationsname "Luzern" wird eingegeben und Search gedrückt. | Es werden alle Abfahren von Luzern aus angezeigt |  |  |
 
 **Verbindung suchen**
 
@@ -56,15 +56,16 @@ Anforderungen: Programm gestartet
 | Schritt | Aktion | Erwartetes Resultat | Erfüllt | Abweichendes Resultat |
 | ----------- | ----------- | ----------- | ----------- | ----------- |
 | 1| Connections wird angeklickt | - Auf dem Bildschirm wird der "Connections" Tab angezeigt |  |  |
-| 2| In der "From" ComboBox wird "Zug" eingegeben und in der "To" ComboBox wird "Stans" eigegeben und auf Suchen gedrückt| - Liste der Verbindungen von Zug auf Stans werden angezeigt | | |
-| 3| In der "Form" ComboBox wird Luzern eigegeben und in der "To" ComboBox wird nichts eigegeben und auf Suchen gedrückt| - Es kommt eine Fehlermeldung das man die Felder vervollständigen sollte.| | |
-| 4| Title | Title | Title | Title |
-| 5| Title | Title | Title | Title |
+| 2| In der "From" ComboBox wird "Zug" eingegeben und in der "To" ComboBox wird "Stans" eigegeben und auf Search gedrückt| - Liste der Verbindungen von Zug auf Stans werden angezeigt | | |
+| 3| In der "Form" ComboBox wird Luzern eigegeben und in der "To" ComboBox wird nichts eigegeben und auf Search gedrückt| - Es kommt eine Fehlermeldung das man die Felder vervollständigen sollte.| | |
 
+**Station Nearby Map**
+
+Anforderungen: Programm gestartet
 | Schritt | Aktion | Erwartetes Resultat | Erfüllt | Abweichendes Resultat |
 | ----------- | ----------- | ----------- | ----------- | ----------- |
-| 1| Title | Title | Title | Title |
-| 2| Title | Title | Title | Title |
+| 1| Stations Nearby Map wird angeklickt| - Auf dem Bildschirm wird der "Stations Nearby Map" angezeigt | | |
+| 2| Man drückt ohne Text auf den Search Button| Title | Title | Title |
 | 3| Title | Title | Title | Title |
 | 4| Title | Title | Title | Title |
 | 5| Title | Title | Title | Title |
