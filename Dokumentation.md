@@ -18,7 +18,7 @@ In diesem Dokument findet man die verschiedenen User Stories und die passenden T
 <img width="182" alt="image" src="https://user-images.githubusercontent.com/69680222/162215961-85ec7e05-9acc-4a55-bb77-4ac10f036e85.png">
 
 ## Ablaufdiagramm Station Suchen
-![image](https://user-images.githubusercontent.com/69680222/162909817-25a042fa-31f9-4f4b-b353-f53b83b22650.png)
+![image](https://user-images.githubusercontent.com/69680222/163379888-aa088a78-867b-45cd-97c7-77bd5ebc37a2.png)
 
 
 ## User Stories
