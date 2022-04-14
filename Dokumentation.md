@@ -129,7 +129,7 @@ Das Design wurde sehr ähnlich zu meinem Mockup und wollte es hier nochmals Teil
 <img width="434" alt="2" src="https://user-images.githubusercontent.com/69680222/163382897-9b35c81a-5544-4419-9784-9aa05cbc9ff6.PNG">
 <img width="426" alt="3" src="https://user-images.githubusercontent.com/69680222/163382899-69a8641e-70aa-4671-922b-c88db5239d0e.PNG">
 <img width="428" alt="4" src="https://user-images.githubusercontent.com/69680222/163382900-1ea4121f-866c-4362-8853-a0eaedcb962a.PNG">
-hr ähnlich zu meinem Mockup und wollte es hier nochmals Teilen:
+
 
 
 ## Fazit
