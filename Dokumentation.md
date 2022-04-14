@@ -39,8 +39,24 @@ Wenn nicht Erfüllt :thumbdown:
 
 Man kann alles mit den Tabs und Pfeilen verfolgen
 
-## Testfälle
+## Testen
+### Testplan
 
+*Abfahrtstafel anzeigen*
+
+Anforderungen: Programm gestartet
+| Schritt | Aktion | Erwartetes Resultat | Erfüllt | Abweichendes Resultat |
+| ----------- | ----------- | ----------- | ----------- | ----------- |
+| 1| Timetable wird angeklickt  | - Auf dem Bildschirm wird der "Timetable" Tab angezeigt |  | |
+| 2| Stationsname "Luzern" wird eingegeben und Suchen gedrückt. | Es werden alle Abfahren von Luzern aus angezeigt |  |  |
+
+| Schritt | Aktion | Erwartetes Resultat | Erfüllt | Abweichendes Resultat |
+| ----------- | ----------- | ----------- | ----------- | ----------- |
+| 1| Title | Title | Title | Title |
+| 2| Title | Title | Title | Title |
+| 3| Title | Title | Title | Title |
+| 4| Title | Title | Title | Title |
+| 5| Title | Title | Title | Title |
 
 | Schritt | Aktion | Erwartetes Resultat | Erfüllt | Abweichendes Resultat |
 | ----------- | ----------- | ----------- | ----------- | ----------- |
