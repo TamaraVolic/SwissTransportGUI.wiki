@@ -35,7 +35,7 @@ In diesem Dokument findet man die verschiedenen User Stories und die passenden T
 | 9| 4| Verbindungen wechseln | Als Aussendienst Mitarbeiter möchte ich das Start- und Endziel wechseln können. | - Start- und Endziel werden gewächselt |✅|
 
 Wenn Erfüllt: ✅ <br>
-Wenn halbwegs Erfüllt: :wavy_dash: <br>
+Wenn teilweise Erfüllt: :wavy_dash: <br>
 Wenn nicht Erfüllt: :x:
 
 Man kann alles mit den Tabs und Pfeilen verfolgen
