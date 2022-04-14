@@ -117,6 +117,8 @@ Anforderung: Programm gestartet
 | ----------- | ----------- | ----------- | ----------- | ----------- |
 | 1| Search Station wird angeklickt| - Auf dem Bildschirm wird der "Search Station" angezeigt | ✅ |  |
 | 2| Es wir im Textfeld "Lausanne" eingegeben und Search gedrückt | - Es werden alle Station in Lausanne angezeigt | ✅ |  |
+
+
 ## Fehler & Bugs
 ### Fehler
 **MSB3884** <br>
@@ -130,7 +132,26 @@ Das Design wurde sehr ähnlich zu meinem Mockup und wollte es hier teilen:
 <img width="426" alt="3" src="https://user-images.githubusercontent.com/69680222/163382899-69a8641e-70aa-4671-922b-c88db5239d0e.PNG">
 <img width="428" alt="4" src="https://user-images.githubusercontent.com/69680222/163382900-1ea4121f-866c-4362-8853-a0eaedcb962a.PNG">
 
+## Installations Anleitung
+Anforderungen:
+Installation von GitHub-Release Herunterladen
 
+1.) Auf Next klicken
+![image](https://user-images.githubusercontent.com/69680222/163399126-796560d7-592f-4223-924d-91a4ac4addf9.png)
+
+2.) Wieder auf Next klicken
+![image](https://user-images.githubusercontent.com/69680222/163399311-d754f970-7f8d-4cc8-87d8-420b8a763011.png)
+
+3.) Wieder auf Next
+![image](https://user-images.githubusercontent.com/69680222/163399410-167e50cb-cc36-4328-8820-53b0843fdde8.png)
+
+4.) Auf schließen klicken und somit ist die Installation beendet
+![image](https://user-images.githubusercontent.com/69680222/163399557-07a774e4-24db-469e-b8a3-4c7bec679acc.png)
+
+5.) Die Applikation kann nun mit Klick auf die Windowstaste unten links und der Suche nach SwissTransportGUI gestartet werden.
+
+## Deinstallation
+1.) Zur Deinstallation wird der heruntergeladene Installer nochmals geöffnet und danach Remove SwissTransportGUI ausgewählt.
 
 ## Fazit
 In dieser ÜK Zeit habe ich bemerkt, das es nicht immer schnell arbeiten muss, wenn es Funktioniert.
