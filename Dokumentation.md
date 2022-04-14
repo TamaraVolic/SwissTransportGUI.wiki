@@ -72,11 +72,49 @@ Anforderungen: Programm gestartet
 Anforderung: Programm gestartet
 | Schritt | Aktion | Erwartetes Resultat | Erfüllt | Abweichendes Resultat |
 | ----------- | ----------- | ----------- | ----------- | ----------- |
-| 1| Search Nearby Station wird angeklickt| - Auf dem Bildschirm wird der "Search Nearby Station" angezeigt | |  |
-| 2| Es wir im TextFeld "Lausanne" eingegeben und Search gedrückt | - | Title | Title |
-| 3| Title | Title | Title | Title |
-| 4| Title | Title | Title | Title |
-| 5| Title | Title | Title | Title |
+| 1| Search Nearby Station wird angeklickt| - Auf dem Bildschirm wird der "Search Station" angezeigt | |  |
+| 2| Es wir im TextFeld "Lausanne" eingegeben und Search gedrückt | - Es werden alle Station in Lausanne angezeigt |  |  |
+
+
+
+## Testprotokoll
+### Tester:
+Name Vorname, Datum
+
+**Abfahrtstafel anzeigen**
+
+Anforderungen: Programm gestartet
+| Schritt | Aktion | Erwartetes Resultat | Erfüllt | Abweichendes Resultat |
+| ----------- | ----------- | ----------- | ----------- | ----------- |
+| 1| Timetable wird angeklickt  | - Auf dem Bildschirm wird der "Timetable" Tab angezeigt |  | |
+| 2| Stationsname "Luzern" wird eingegeben und Search gedrückt. | Es werden alle Abfahren von Luzern aus angezeigt |  |  |
+
+**Verbindung suchen**
+
+Anforderungen: Programm gestartet
+| Schritt | Aktion | Erwartetes Resultat | Erfüllt | Abweichendes Resultat |
+| ----------- | ----------- | ----------- | ----------- | ----------- |
+| 1| Connections wird angeklickt | - Auf dem Bildschirm wird der "Connections" Tab angezeigt |  |  |
+| 2| In der "From" ComboBox wird "Zug" eingegeben und in der "To" ComboBox wird "Stans" eigegeben und auf Search gedrückt| - Liste der Verbindungen von Zug auf Stans werden angezeigt | | |
+| 3| In der "Form" ComboBox wird Luzern eigegeben und in der "To" ComboBox wird nichts eigegeben und auf Search gedrückt| - Es kommt eine Fehlermeldung das man die Felder vervollständigen sollte.| | |
+
+**Station Nearby Map**
+
+Anforderungen: Programm gestartet
+| Schritt | Aktion | Erwartetes Resultat | Erfüllt | Abweichendes Resultat |
+| ----------- | ----------- | ----------- | ----------- | ----------- |
+| 1| Stations Nearby Map wird angeklickt| - Auf dem Bildschirm wird der "Stations Nearby Map" angezeigt | | |
+| 2| Man drückt ohne Text auf den Search Button| - Die Weltkarte wird angezeigt | | |
+
+**Search Nearby Station**
+
+Anforderung: Programm gestartet
+| Schritt | Aktion | Erwartetes Resultat | Erfüllt | Abweichendes Resultat |
+| ----------- | ----------- | ----------- | ----------- | ----------- |
+| 1| Search Nearby Station wird angeklickt| - Auf dem Bildschirm wird der "Search Station" angezeigt | |  |
+| 2| Es wir im TextFeld "Lausanne" eingegeben und Search gedrückt | - Es werden alle Station in Lausanne angezeigt |  |  |
+## Fehler & Bugs
+
 
 | Schritt | Aktion | Erwartetes Resultat | Erfüllt | Abweichendes Resultat |
 | ----------- | ----------- | ----------- | ----------- | ----------- |
@@ -85,7 +123,3 @@ Anforderung: Programm gestartet
 | 3| Title | Title | Title | Title |
 | 4| Title | Title | Title | Title |
 | 5| Title | Title | Title | Title |
-
-## Testprotokoll
-
-## Fehler & Bugs
