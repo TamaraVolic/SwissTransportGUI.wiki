@@ -14,6 +14,7 @@ Der Zweck des Dokumentes ist es das man sehen kann welche Verschiedenen Schritte
 In diesem Dokument findet man die verschiedenen User Stories und die passenden Tests.
 
 ## Mockups
+Das sind meine Selbsterstellten Mockups für dieses Projekt. Ich habe die Mockups versucht simple zu designen damit, falls es Änderungen gibt es immer noch ähnlich zu meiner Original Idee ist.
 <img width="556" alt="image" src="https://user-images.githubusercontent.com/69680222/162215836-92872d92-c0a5-4533-8dfe-c3fb60454696.png">
 <img width="182" alt="image" src="https://user-images.githubusercontent.com/69680222/162215961-85ec7e05-9acc-4a55-bb77-4ac10f036e85.png">
 
@@ -121,6 +122,15 @@ Anforderung: Programm gestartet
 **MSB3884** <br>
 ![image](https://user-images.githubusercontent.com/69680222/163334331-c057d27a-f695-40dd-8877-df69f4fb0290.png) <br>
 Dieser Fehler wird nach Urs Nussbaumer nicht Bewertet.
+
+##Schlussdesign
+Das Design wurde sehr ähnlich zu meinem Mockup und wollte es hier nochmals Teilen:
+<img width="429" alt="1" src="https://user-images.githubusercontent.com/69680222/163382895-ece507c4-b507-4e95-a1ca-59d686fdb630.PNG">
+<img width="434" alt="2" src="https://user-images.githubusercontent.com/69680222/163382897-9b35c81a-5544-4419-9784-9aa05cbc9ff6.PNG">
+<img width="426" alt="3" src="https://user-images.githubusercontent.com/69680222/163382899-69a8641e-70aa-4671-922b-c88db5239d0e.PNG">
+<img width="428" alt="4" src="https://user-images.githubusercontent.com/69680222/163382900-1ea4121f-866c-4362-8853-a0eaedcb962a.PNG">
+hr ähnlich zu meinem Mockup und wollte es hier nochmals Teilen:
+
 
 ## Fazit
 In dieser ÜK Zeit habe ich bemerkt das es nicht immer schnell arbeiten muss, wenn es Funktioniert.
