@@ -116,7 +116,7 @@ Anforderung: Programm gestartet
 ## Fehler & Bugs
 ###Fehler
 **MSB3884**
-![image](https://user-images.githubusercontent.com/69680222/163334331-c057d27a-f695-40dd-8877-df69f4fb0290.png)
+![image](https://user-images.githubusercontent.com/69680222/163334331-c057d27a-f695-40dd-8877-df69f4fb0290.png) <br>
 Dieser Fehler wird nach Urs Nussbaumer nicht Bewertet.
 
 | Schritt | Aktion | Erwartetes Resultat | Erfüllt | Abweichendes Resultat |
